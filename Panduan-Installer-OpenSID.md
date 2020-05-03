@@ -1,4 +1,4 @@
-## Selamat datang di Panduan Instalasi OpenSID dgn Script-Instller
+## Selamat datang di Panduan Instalasi OpenSID
 
 ### Apa itu Installer OpenSID ???
 **Installer OpenSID** adalah script yg digunakan untuk melakukan proses pemasangan website secara mudah dengan melalui tahapan-tahapan yang dianjurkan oleh OpenSID. Instller ini hadir untuk memudahkan pengguna pada saat pemasangan aplikasi OpenSID.
