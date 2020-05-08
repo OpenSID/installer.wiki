@@ -30,7 +30,7 @@
 
     ![](https://user-images.githubusercontent.com/57283157/80909272-26244500-8d51-11ea-9f77-018ade7b2ab3.png)
 
-5. Halaman **Pengaturan Basisdata**. Input data pd halaman tsb sesuai dengan settingan yang anda miliki.
+5. Halaman **Pengaturan Basisdata**. Isikan nama basisdata, pengguna, sandi dan host pd halaman tsb sesuai dengan settingan yang sudah anda buat sebelumnya. Tekan **Hubungkan**.
 
     ![](https://user-images.githubusercontent.com/57283157/80909276-291f3580-8d51-11ea-864a-833600771d17.png)
 
@@ -42,9 +42,9 @@
 
     ![](https://user-images.githubusercontent.com/57283157/80909278-29b7cc00-8d51-11ea-8f66-cf2a64ed64c5.png)
 
-   Tekan **Import** maka proses impor akan dijalankan. Proses ini akan memakan waktu beberapa menit tergantung ukuran basisdata dan hosting yg anda gunakan. Setelah proses impor selesai, maka anda akan dialihkan ke halaman pengaturan profil desa.
+   Tekan **Import** maka proses impor akan dijalankan. Proses ini akan memakan waktu beberapa menit tergantung ukuran basisdata dan hosting yg anda gunakan. Setelah proses impor selesai, maka anda akan arahkan ke halaman pengaturan profil desa.
 
-8. Halaman **Pengaturan Profil Desa**. Input data yg dibutuhkan sesuai dengan data desa anda, kemudian tekan **Selesai**.
+8. Halaman **Pengaturan Profil Desa**. Isikan data yg dibutuhkan sesuai dengan data desa anda. Tekan **Lanjutkan**.
 
     ![](https://user-images.githubusercontent.com/57283157/80909279-2a506280-8d51-11ea-9db7-dfc6c13e1612.png)
 
@@ -52,7 +52,7 @@
 
     ![](https://user-images.githubusercontent.com/57283157/80909282-2b818f80-8d51-11ea-9a08-255ba3f7b8f2.png)
 
-10. Setelah proses instalasi selesai, anda akan dialihkan ke halaman migrasi database namun harus melewati halaman login/siteman terlebih dahulu.
+10. Setelah proses instalasi selesai, anda akan diarahkanke halaman migrasi database namun harus melewati halaman login/siteman terlebih dahulu.
 
-11. Setelah proses migrasi selesai, website sudah siap digunakan.
+11. Setelah proses migrasi selesai, maka website sudah siap digunakan.
 
