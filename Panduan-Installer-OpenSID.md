@@ -13,7 +13,7 @@
 
 * OpenSID (https://github.com/OpenSID/OpenSID/releases)
 * Installer (https://github.com/OpenSID/installer/releases)
-* Database (jika ingin menggunakan database lain)
+* Contoh Data Awal(jika ingin menggunakan database lain)
 
 ### Bagaimana Proses Instalasi ???
 1. **Jalankan Server**.
